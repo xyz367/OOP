@@ -1,0 +1,13 @@
+MoveUp W
+MoveDown S
+MoveLeft A
+MoveRight D
+PassTurn P
+Ability1 1
+Ability2 2
+Ability3 3
+Ability4 4
+ChangeRenderMode V
+Save K
+Load L
+Exit M
