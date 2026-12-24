@@ -68,7 +68,6 @@ bool SaveSystem::finishSave(std::ofstream& out, const std::string& path)
 
 	if (hadPreviousSave)
 	{
-		// Never overwrite a backup left by an earlier failed operation.
 		if (!fs::is_regular_file(path, fileError) || fileError ||
 			fs::exists(backup, fileError) || fileError)
 		{
